@@ -18,6 +18,8 @@ namespace _02LaboratoryExercise1
         public CashierWindowQueueForm()
         {
             InitializeComponent();
+            DisplayCashierQueue(QueuingForm.CashierClass.CashierQueue);
+    
             AutoRefresh();  
         }
 

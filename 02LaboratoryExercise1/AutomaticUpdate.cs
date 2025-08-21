@@ -29,7 +29,7 @@ namespace _02LaboratoryExercise1
                 lblCurrentNumber.Text = newNumber.ToString();
             }
         }
-        
+
         public static class QueueManager
         {
             private static int currentNumber = 0;
@@ -47,10 +47,15 @@ namespace _02LaboratoryExercise1
 
         private void label2_Click(object sender, EventArgs e)
         {
-      
+
 
             QueueDisplayForm queueDisplayForm = new QueueDisplayForm();
             queueDisplayForm.Show();
+        }
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            base.OnFormClosing(e);
+            QueueManager.OnNumberUpdated -= UpdateLabel;
         }
     }
 }
