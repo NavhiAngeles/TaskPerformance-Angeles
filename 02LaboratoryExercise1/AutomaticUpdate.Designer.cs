@@ -28,8 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.label1 = new System.Windows.Forms.Label();
             this.lblCurrentNumber = new System.Windows.Forms.Label();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.SuspendLayout();
             // 
             // label1
@@ -55,6 +57,10 @@
             this.lblCurrentNumber.Text = "P - 10003";
             this.lblCurrentNumber.Click += new System.EventHandler(this.label2_Click);
             // 
+            // timer1
+            // 
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
+            // 
             // AutomaticUpdate
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -74,5 +80,6 @@
 
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblCurrentNumber;
+        public System.Windows.Forms.Timer timer1;
     }
 }

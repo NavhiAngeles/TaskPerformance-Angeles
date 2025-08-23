@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static _02LaboratoryExercise1.QueuingForm;
 
 namespace _02LaboratoryExercise1
 {
@@ -48,14 +49,20 @@ namespace _02LaboratoryExercise1
         private void label2_Click(object sender, EventArgs e)
         {
 
-
-            QueueDisplayForm queueDisplayForm = new QueueDisplayForm();
+            QueuingForm queueDisplayForm = new QueuingForm();
             queueDisplayForm.Show();
         }
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
             base.OnFormClosing(e);
             QueueManager.OnNumberUpdated -= UpdateLabel;
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        { 
+            lblCurrentNumber.Text = CashierClass.CashierQueue.Peek().ToString();
+            
+
         }
     }
 }

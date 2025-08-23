@@ -33,6 +33,7 @@ namespace _02LaboratoryExercise1
             lblQueue.Text = cashier.CashierGeneratedNumber("P - ");
             CashierClass.getNumberInQueue = lblQueue.Text;
             CashierClass.CashierQueue.Enqueue(CashierClass.getNumberInQueue);
+            AutomaticUpdate.timer1.Start();
         }
         public class CashierClass
         {
